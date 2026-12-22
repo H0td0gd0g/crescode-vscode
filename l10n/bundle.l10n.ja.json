@@ -1,0 +1,21 @@
+{
+  "To do": "未着手",
+  "In progress": "作業中",
+  "Done": "完了",
+  "On hold": "保留",
+  "not in code": "コードになし",
+  "no such file": "ファイルなし",
+  "{0} was not found in {1}.": "{1} に {0} が見つかりません。",
+  "{0} was not found in this folder.": "このフォルダに {0} が見つかりません。",
+  "Choose the project that belongs to this folder": "このフォルダに対応するプロジェクトを選択",
+  "There are no projects in Crescode.": "Crescodeにプロジェクトがありません。",
+  "Status of {0}": "{0} の状態",
+  "Cannot connect to Crescode.": "Crescodeに接続できません。",
+  "Could not change the status. The function may have been deleted.": "状態を変更できませんでした。関数が削除された可能性があります。",
+  "This Crescode is too old. Update it to change statuses here.": "Crescodeの版が古いため、ここから状態を変更できません。Crescodeを更新してください。",
+  "Log in to Crescode first.": "先にCrescodeにログインしてください。",
+  "Wrong password.": "パスワードが違います。",
+  "Too many wrong passwords. Wait about 30 seconds and try again.": "失敗が続いたため、30秒ほど待ってから試してください。",
+  "No password is set. Open Crescode in the browser first.": "パスワードが設定されていません。先にブラウザでCrescodeを開いてください。",
+  "Crescode password": "Crescodeのパスワード"
+}

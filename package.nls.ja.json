@@ -1,0 +1,17 @@
+{
+  "description": "Crescodeの設計図をコードの横に表示します。関数への移動、状態の変更、まだ書いていない関数の確認ができます。",
+  "setting.url": "このPCで動いているCrescodeのアドレス。localhostと127.0.0.1だけ使えます。",
+  "view.design": "設計図",
+  "command.login": "ログイン",
+  "command.logout": "ログアウト",
+  "command.selectProject": "プロジェクトを選ぶ",
+  "command.refresh": "更新",
+  "command.openBrowser": "ブラウザで開く",
+  "command.setStatus": "状態を変更",
+  "command.goToCode": "コードへ移動",
+  "welcome.offline": "Crescodeに接続できません。起動しているか確認してください。\n[再試行](command:crescode.refresh)\n[アドレスを変更](command:workbench.action.openSettings?%5B%22crescode.url%22%5D)",
+  "welcome.signedOut": "Crescodeのパスワードでログインしてください。\n[ログイン](command:crescode.login)",
+  "welcome.badUrl": "アドレスには、http://127.0.0.1:8080 のようにこのPCのものを指定してください。\n[アドレスを変更](command:workbench.action.openSettings?%5B%22crescode.url%22%5D)",
+  "welcome.choose": "このフォルダに対応するプロジェクトを選んでください。\n[プロジェクトを選ぶ](command:crescode.selectProject)",
+  "welcome.empty": "このプロジェクトにはまだファイルがありません。\n[ブラウザで開く](command:crescode.openBrowser)"
+}

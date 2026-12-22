@@ -1,0 +1,79 @@
+{
+  "name": "crescode",
+  "displayName": "Crescode",
+  "description": "%description%",
+  "version": "0.2.0",
+  "publisher": "h0td0gd0g",
+  "license": "Apache-2.0",
+  "private": true,
+  "repository": { "type": "git", "url": "https://github.com/H0td0gd0g/crescode-vscode.git" },
+  "icon": "media/icon.png",
+  "engines": { "vscode": "^1.100.0" },
+  "categories": ["Other"],
+  "main": "./out/extension.js",
+  "l10n": "./l10n",
+  "activationEvents": [],
+  "capabilities": { "virtualWorkspaces": false, "untrustedWorkspaces": { "supported": true } },
+  "contributes": {
+    "configuration": {
+      "title": "Crescode",
+      "properties": {
+        "crescode.url": {
+          "type": "string",
+          "default": "http://127.0.0.1:8080",
+          "scope": "machine",
+          "description": "%setting.url%"
+        }
+      }
+    },
+    "viewsContainers": {
+      "activitybar": [{ "id": "crescode", "title": "Crescode", "icon": "media/activity.svg" }]
+    },
+    "views": {
+      "crescode": [{ "id": "crescode.design", "name": "%view.design%", "icon": "media/activity.svg" }]
+    },
+    "viewsWelcome": [
+      { "view": "crescode.design", "contents": "%welcome.offline%", "when": "crescode.state == offline" },
+      { "view": "crescode.design", "contents": "%welcome.signedOut%", "when": "crescode.state == signedOut" },
+      { "view": "crescode.design", "contents": "%welcome.badUrl%", "when": "crescode.state == badUrl" },
+      { "view": "crescode.design", "contents": "%welcome.choose%", "when": "crescode.state == choose" },
+      { "view": "crescode.design", "contents": "%welcome.empty%", "when": "crescode.state == empty" }
+    ],
+    "commands": [
+      { "command": "crescode.login", "title": "%command.login%", "category": "Crescode" },
+      { "command": "crescode.logout", "title": "%command.logout%", "category": "Crescode" },
+      { "command": "crescode.selectProject", "title": "%command.selectProject%", "category": "Crescode", "icon": "$(project)" },
+      { "command": "crescode.refresh", "title": "%command.refresh%", "category": "Crescode", "icon": "$(refresh)" },
+      { "command": "crescode.openBrowser", "title": "%command.openBrowser%", "category": "Crescode", "icon": "$(link-external)" },
+      { "command": "crescode.setStatus", "title": "%command.setStatus%", "category": "Crescode", "icon": "$(edit)" },
+      { "command": "crescode.goToCode", "title": "%command.goToCode%", "category": "Crescode" }
+    ],
+    "menus": {
+      "view/title": [
+        { "command": "crescode.selectProject", "when": "view == crescode.design", "group": "navigation@1" },
+        { "command": "crescode.openBrowser", "when": "view == crescode.design", "group": "navigation@2" },
+        { "command": "crescode.refresh", "when": "view == crescode.design", "group": "navigation@3" }
+      ],
+      "view/item/context": [
+        { "command": "crescode.setStatus", "when": "viewItem == function", "group": "inline" },
+        { "command": "crescode.setStatus", "when": "viewItem == function", "group": "1_status" },
+        { "command": "crescode.goToCode", "when": "viewItem == function", "group": "0_open" }
+      ],
+      "commandPalette": [
+        { "command": "crescode.setStatus", "when": "false" },
+        { "command": "crescode.goToCode", "when": "false" }
+      ]
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test test/*.test.js",
+    "package": "tsc && vsce package --no-dependencies"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/vscode": "~1.100.0",
+    "@vscode/vsce": "^4.1.1",
+    "typescript": "^7.1.2"
+  }
+}
