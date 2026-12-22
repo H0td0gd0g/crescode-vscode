@@ -11,7 +11,7 @@
   "command.goToCode": "Go to Code",
   "welcome.offline": "Cannot connect to Crescode. Check that it is running.\n[Try Again](command:crescode.refresh)\n[Change Address](command:workbench.action.openSettings?%5B%22crescode.url%22%5D)",
   "welcome.signedOut": "Log in with your Crescode password.\n[Log In](command:crescode.login)",
-  "welcome.badUrl": "The address must be on this computer, such as http://127.0.0.1:8080.\n[Change Address](command:workbench.action.openSettings?%5B%22crescode.url%22%5D)",
+  "welcome.badUrl": "The address must be on this computer, such as http://127.0.0.1:8888.\n[Change Address](command:workbench.action.openSettings?%5B%22crescode.url%22%5D)",
   "welcome.choose": "Choose the project that belongs to this folder.\n[Choose Project](command:crescode.selectProject)",
   "welcome.empty": "This project has no files yet.\n[Open in Browser](command:crescode.openBrowser)"
 }

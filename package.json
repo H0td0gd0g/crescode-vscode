@@ -2,7 +2,7 @@
   "name": "crescode",
   "displayName": "Crescode",
   "description": "%description%",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "publisher": "h0td0gd0g",
   "license": "Apache-2.0",
   "private": true,
@@ -20,7 +20,7 @@
       "properties": {
         "crescode.url": {
           "type": "string",
-          "default": "http://127.0.0.1:8080",
+          "default": "http://127.0.0.1:8888",
           "scope": "machine",
           "description": "%setting.url%"
         }

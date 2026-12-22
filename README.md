@@ -1,47 +1,47 @@
 # Crescode for VS Code
 
-[English](README.en.md)
+[日本語](README.ja.md)
 
-[Crescode](https://github.com/H0td0gd0g/crescode) の設計図を、コードの横に表示するVS Code拡張です。
+Shows your [Crescode](https://github.com/H0td0gd0g/crescode) design beside the code.
 
-- ファイルと関数を、状態と完了率つきで一覧にする
-- 関数を押すと、コードの定義に移動する
-- 右の鉛筆で状態を変えると、Crescodeに保存される。ブラウザでの変更も数秒で反映される
-- 設計図にあってコードにない関数に「コードになし」と表示する。「完了」なのにないものは警告の印になる
+- Lists files and functions with their status and completion
+- Jumps to a function's definition when you click it
+- Saves a status to Crescode when you change it with the pencil. Changes in the browser arrive within seconds
+- Shows "not in code" for functions that are only in the design, with a warning if they are marked as done
 
-## 使う
+## Use it
 
-1. Crescodeを起動する（新しい版が必要）
-2. `crescode-0.2.0.vsix` を入れる: `code --install-extension crescode-0.2.0.vsix`
-3. コードのフォルダを開き、左端の月のアイコンを押す
-4. Crescodeのパスワードでログインし、プロジェクトを選ぶ
+1. Start Crescode (a recent version)
+2. Install `crescode-0.2.1.vsix`: `code --install-extension crescode-0.2.1.vsix`
+3. Open your code folder and click the moon on the left edge
+4. Log in with your Crescode password and choose the project
 
-選んだプロジェクトは、フォルダごとに記憶します。ポートを変えた場合は、設定の `crescode.url` を直します。
+The project is remembered for each folder. If you changed the port, set `crescode.url`.
 
-## 関数の探し方
+## How functions are found
 
-設計図のファイル名（`api/auth.py`）と関数名（`login`、`User.save`、`User::save`）を手がかりに、コードの文字を調べます。
-対応する言語は、Python、C、C++、JavaScript、TypeScript、Java、C#、Go、Rust、Kotlin、Swift、Ruby、PHP、Lua、Dart、シェルです。
-ほかの言語では、名前が最初に出てくる行に移動します。
+The extension reads the code as text, using the file name (`api/auth.py`) and function name (`login`, `User.save`, `User::save`) in the design.
+It knows Python, C, C++, JavaScript, TypeScript, Java, C#, Go, Rust, Kotlin, Swift, Ruby, PHP, Lua, Dart and shell.
+In other languages it goes to the first line that contains the name.
 
-マクロで作られる関数や、特殊な書き方の関数は見つからないことがあります。
+Functions made by macros or written in unusual ways may not be found.
 
-## 通信
+## Network
 
-このPCのCrescode（`localhost` か `127.0.0.1`）とだけ通信します。コードの内容はどこにも送りません。
-パスワードは保存せず、接続用のキーだけをVS Codeの安全な保管場所に入れます。
+It talks only to Crescode on this computer (`localhost` or `127.0.0.1`). Your code is not sent anywhere.
+The password is not stored. Only a connection token is, in the secret storage of VS Code.
 
-## 開発
+## Development
 
-Node.js 22以上が必要です。
+You need Node.js 22 or later.
 
 ```sh
 npm install
-npm test                  # 単体テスト
-test/integration.sh       # 本物のVS CodeとCrescodeで確かめる（Dockerとxvfbが必要）
-npm run package           # VSIXを作る
+npm test                  # unit tests
+test/integration.sh       # a real VS Code and Crescode (needs Docker and xvfb)
+npm run package           # makes the VSIX
 ```
 
-## ライセンス
+## License
 
 [Apache License 2.0](LICENSE)

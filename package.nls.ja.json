@@ -11,7 +11,7 @@
   "command.goToCode": "コードへ移動",
   "welcome.offline": "Crescodeに接続できません。起動しているか確認してください。\n[再試行](command:crescode.refresh)\n[アドレスを変更](command:workbench.action.openSettings?%5B%22crescode.url%22%5D)",
   "welcome.signedOut": "Crescodeのパスワードでログインしてください。\n[ログイン](command:crescode.login)",
-  "welcome.badUrl": "アドレスには、http://127.0.0.1:8080 のようにこのPCのものを指定してください。\n[アドレスを変更](command:workbench.action.openSettings?%5B%22crescode.url%22%5D)",
+  "welcome.badUrl": "アドレスには、http://127.0.0.1:8888 のようにこのPCのものを指定してください。\n[アドレスを変更](command:workbench.action.openSettings?%5B%22crescode.url%22%5D)",
   "welcome.choose": "このフォルダに対応するプロジェクトを選んでください。\n[プロジェクトを選ぶ](command:crescode.selectProject)",
   "welcome.empty": "このプロジェクトにはまだファイルがありません。\n[ブラウザで開く](command:crescode.openBrowser)"
 }
