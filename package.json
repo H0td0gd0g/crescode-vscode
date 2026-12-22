@@ -6,7 +6,7 @@
   "publisher": "h0td0gd0g",
   "license": "Apache-2.0",
   "private": true,
-  "repository": { "type": "git", "url": "https://github.com/H0td0gd0g/crescode-vscode.git" },
+  "repository": { "type": "git", "url": "https://github.com/CrescodePlugins/crescode-vscode.git" },
   "icon": "media/icon.png",
   "engines": { "vscode": "^1.100.0" },
   "categories": ["Other"],
