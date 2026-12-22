@@ -12,9 +12,9 @@ Shows your [Crescode](https://github.com/H0td0gd0g/crescode) design beside the c
 ## Use it
 
 1. Start Crescode (a recent version)
-2. Install `crescode-0.2.1.vsix`: `code --install-extension crescode-0.2.1.vsix`
+2. Install [`crescode-0.2.1.vsix`](https://github.com/H0td0gd0g/crescode-vscode/releases/latest): `code --install-extension crescode-0.2.1.vsix`
 3. Open your code folder and click the moon on the left edge
-4. Log in with your Crescode password and choose the project
+4. Choose the project. If you use a password in Crescode, log in first
 
 The project is remembered for each folder. If you changed the port, set `crescode.url`.
 

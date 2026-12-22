@@ -12,9 +12,9 @@
 ## 使う
 
 1. Crescodeを起動する（新しい版が必要）
-2. `crescode-0.2.1.vsix` を入れる: `code --install-extension crescode-0.2.1.vsix`
+2. [`crescode-0.2.1.vsix`](https://github.com/H0td0gd0g/crescode-vscode/releases/latest) を入れる: `code --install-extension crescode-0.2.1.vsix`
 3. コードのフォルダを開き、左端の月のアイコンを押す
-4. Crescodeのパスワードでログインし、プロジェクトを選ぶ
+4. プロジェクトを選ぶ（Crescodeでパスワードを使っている場合は、先にログインする）
 
 選んだプロジェクトは、フォルダごとに記憶します。ポートを変えた場合は、設定の `crescode.url` を直します。
 
